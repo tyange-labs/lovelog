@@ -52,9 +52,11 @@ a {
 	color: var(--page-link);
 }
 
+/* 손글씨 사진은 배경이 투명한 PNG라 어두운 바탕(어둡게 테마, PNG 카드)에선 검은 글씨가 묻힌다. */
 img {
 	max-width: 100%;
 	height: auto;
+	background: var(--color-scrap);
 }
 
 .page {
