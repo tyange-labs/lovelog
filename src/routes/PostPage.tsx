@@ -56,13 +56,13 @@ export default function PostPage() {
 										.join(' ')}
 								</b>
 							</p>
+							<Show when={loaded().title.trim().length > 0}>
+								<h1 class="post-title">{loaded().title}</h1>
+							</Show>
 							<div
 								// eslint-disable-next-line solid/no-innerhtml
 								innerHTML={renderMarkdown(loaded().content)}
 							/>
-							<Show when={loaded().title.trim().length > 0}>
-								<p>— {loaded().title}</p>
-							</Show>
 						</article>
 						<hr />
 						<PostActions post={loaded()} />
